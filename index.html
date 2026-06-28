@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub User Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav">
+      <h2>🐙 GitExplorer</h2>
+      <button id="themeBtn">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>GitHub User Explorer</h1>
+      <p>Search any GitHub profile and view user details with repositories.</p>
+
+      <div class="search-box">
+        <input type="text" id="username" placeholder="Enter GitHub username e.g. octocat">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <p id="message"></p>
+    </section>
+
+    <section id="welcomeBox" class="welcome-box">
+      <h2>Start Exploring</h2>
+      <p>Enter a GitHub username and click search.</p>
+    </section>
+
+    <section id="dashboard" class="dashboard hidden">
+
+      <div class="profile-card">
+        <img id="avatar" src="" alt="User Avatar">
+
+        <h2 id="name"></h2>
+        <p id="login" class="username"></p>
+        <p id="bio"></p>
+
+        <div class="stats">
+          <div>
+            <h3 id="followers">0</h3>
+            <p>Followers</p>
+          </div>
+          <div>
+            <h3 id="following">0</h3>
+            <p>Following</p>
+          </div>
+          <div>
+            <h3 id="reposCount">0</h3>
+            <p>Repos</p>
+          </div>
+        </div>
+
+        <div class="details">
+          <p><b>Company:</b> <span id="company"></span></p>
+          <p><b>Location:</b> <span id="location"></span></p>
+          <p><b>Blog:</b> <a id="blog" href="#" target="_blank"></a></p>
+        </div>
+
+        <a id="profileLink" href="#" target="_blank" class="profile-btn">Open GitHub Profile</a>
+      </div>
+
+      <div class="repo-section">
+        <h2>Top Repositories</h2>
+        <div id="repoList" class="repo-grid"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 GitExplorer Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
